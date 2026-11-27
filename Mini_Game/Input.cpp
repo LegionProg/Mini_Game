@@ -28,3 +28,13 @@ int Input::Generator(int max)
 {
 	return rand() % (max + 1);
 }
+
+void Input::SetChoiceColours(int i)
+{
+	std::cout << "Saisissez une combinaisont pour votre essai " << i << " : " << std::endl;
+	std::cin >> choiceColours; // trouvez solution
+}
+char* Input::GetChoiceColours()
+{
+	return choiceColours;
+}

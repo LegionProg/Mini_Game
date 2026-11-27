@@ -24,6 +24,7 @@
     <ClCompile Include="Input.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Fire.cpp" />
+    <ClCompile Include="Mastermind.cpp" />
     <ClCompile Include="Morpion.cpp" />
     <ClCompile Include="PFC.cpp" />
     <ClCompile Include="PlusOuMoins.cpp" />
@@ -33,6 +34,7 @@
     <ClInclude Include="Fire.h" />
     <ClInclude Include="GameManager.h" />
     <ClInclude Include="Input.h" />
+    <ClInclude Include="Mastermind.h" />
     <ClInclude Include="Morpion.h" />
     <ClInclude Include="PFC.h" />
     <ClInclude Include="PlusOuMoins.h" />
